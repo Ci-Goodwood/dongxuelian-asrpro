@@ -1,0 +1,32 @@
+#include "asr.h"
+extern "C"{ void * __dso_handle = 0 ;}
+#include "setup.h"
+
+uint32_t snid;
+void ASR_CODE();
+
+//{speak:小蝶-清新女声,vol:10,speed:10,platform:haohaodada}
+//{playid:10001,voice:你好，我是您的智能语音助手，请用天问五幺唤醒我}
+//{playid:10002,voice:我休息了，用天问五幺唤醒我}
+
+/*描述该功能...
+*/
+void ASR_CODE(){
+
+}
+
+void hardware_init(){
+  //需要操作系统启动后初始化的内容
+  vol_set(7);
+  vTaskDelete(NULL);
+}
+
+void setup()
+{
+  //需要操作系统启动前初始化的内容
+  //{ID:0,keyword:"唤醒词",ASR:"天问五幺",ASRTO:"我在"}
+  //{ID:1,keyword:"命令词",ASR:"今天天气",ASRTO:"杭州今天晴，空气良好，适合出去走走"}
+  //{ID:2,keyword:"命令词",ASR:"你几岁了",ASRTO:"我今年已经五岁了"}
+  //{ID:3,keyword:"命令词",ASR:"你会做什么",ASRTO:"我可以陪你聊天哦"}
+  //{ID:4,keyword:"命令词",ASR:"给我讲个笑话吧",ASRTO:"以前有一个人在睡觉，然后一只蚊子过来咬他了。他被叮醒正准备一只手啪下去的时候，蚊子对他说，求求你别杀我，今天是我的生日。那个人听说后，小心翼翼把蚊子放在手心，一边拍手一边唱生日快乐歌！"}
+}

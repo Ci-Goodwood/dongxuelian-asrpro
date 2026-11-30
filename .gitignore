@@ -1,0 +1,13 @@
+# 天问Block 工程产物
+*.bin
+!firmware/fw.bin
+!backup/voice.原始备份.bin
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 临时
+*.tmp
+*.log
